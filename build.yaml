@@ -1,14 +1,14 @@
-# Isolation test: original upstream ZMK and driver, with only the XIAO board identifier changed.
-# This isolates the board identifier from the ZMK fork and driver changes.
+# Board identifier check: use the board name supported by the current upstream ZMK revision.
+# The original working configuration uses seeeduino_xiao_ble (not xiao_ble/nrf52840).
 ---
 include:
- - board: xiao_ble/nrf52840
+ - board: seeeduino_xiao_ble
    shield: roBa_R
    snippet: studio-rpc-usb-uart
    artifact-name: roBa_R
- - board: xiao_ble/nrf52840
+ - board: seeeduino_xiao_ble
    shield: roBa_L
    artifact-name: roBa_L
- - board: xiao_ble/nrf52840
+ - board: seeeduino_xiao_ble
    shield: settings_reset
    artifact-name: settings_reset
