@@ -1,13 +1,13 @@
-# 4mple Lab ZMK uses the xiao_ble/nrf52840 board identifier.
+# Test the legacy XIAO BLE board target with the Chirakey ZMK fork.
 ---
 include:
- - board: xiao_ble/nrf52840
+ - board: seeeduino_xiao_ble
    shield: roBa_R
    snippet: studio-rpc-usb-uart
    artifact-name: roBa_R
- - board: xiao_ble/nrf52840
+ - board: seeeduino_xiao_ble
    shield: roBa_L
    artifact-name: roBa_L
- - board: xiao_ble/nrf52840
+ - board: seeeduino_xiao_ble
    shield: settings_reset
    artifact-name: settings_reset
