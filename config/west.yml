@@ -2,8 +2,8 @@ manifest:
   remotes:
     - name: zmkfirmware
       url-base: https://github.com/zmkfirmware
-    - name: kumamuk-git
-      url-base: https://github.com/kumamuk-git
+    - name: rrmatsu
+      url-base: https://github.com/RRmatsu
     - name: 4mplelab
       url-base: https://github.com/4mplelab
   projects:
@@ -12,8 +12,8 @@ manifest:
       revision: 05d9b892582fb6c0896955a0f2f176a7ea3ce26f
       import: app/west.yml
     - name: zmk-pmw3610-driver
-      remote: kumamuk-git
-      revision: main
+      remote: rrmatsu
+      revision: 1d33adcdfd304985393f1456488d70f1ca803726
     - name: zmk-feature-input-stream
       remote: 4mplelab
       revision: b2d46c4fa4b34b39421c8335c52ce41853b64a11
