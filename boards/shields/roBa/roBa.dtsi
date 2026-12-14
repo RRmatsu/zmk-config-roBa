@@ -118,6 +118,10 @@
     };
 };
 
+&gpio1 {
+    /delete-property/ gpiote-instance;
+};
+
 &spi0 {
     status = "disabled";
 
