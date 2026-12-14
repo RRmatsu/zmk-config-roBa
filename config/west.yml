@@ -13,7 +13,7 @@ manifest:
       import: app/west.yml
     - name: zmk-pmw3610-driver
       remote: rrmatsu
-      revision: 9cc9ac540cf94fccd3d4f23cac728446832e5d1e
+      revision: 5f5a92511a40c6fb1e48bb6e886ceb8dba8d9e6b
     - name: zmk-feature-input-stream
       remote: 4mplelab
       revision: b2d46c4fa4b34b39421c8335c52ce41853b64a11
